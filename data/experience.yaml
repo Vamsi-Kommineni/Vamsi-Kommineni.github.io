@@ -41,5 +41,6 @@
   role: Intern, Signal Processing
   org: University of Applied Sciences Jena (EAH Jena)
   location: Jena, Germany
-  bullets:
-    - Reconstructed noisy signals in Python using compressed sensing and Fourier transforms across varying noise thresholds, then assessed signal integrity.
+  summary: >-
+    Reconstructed noisy signals in Python using compressed sensing and Fourier
+    transforms across varying noise thresholds, then assessed signal integrity.
