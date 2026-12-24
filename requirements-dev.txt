@@ -1,5 +1,5 @@
 # Tests and asset generation (not needed to build the site itself).
 -r requirements.txt
-pytest==9.1.1
+pytest==9.2.0
 Pillow==13.0.0
 pypdf==7.4.2
