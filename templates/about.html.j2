@@ -1,0 +1,57 @@
+{% extends "base.html.j2" %}
+{% from "partials/icons.html.j2" import icon %}
+{% block content %}
+<section class="view">
+  <span class="eyebrow">{{ about.eyebrow }}</span>
+  <h1 class="page-title">{{ about.heading }}</h1>
+  <p class="sub">{{ about.sub }}</p>
+
+  <div class="about-grid">
+    <div class="prose">
+      {% for p in about.bio %}<p>{{ p | mdinline }}</p>{% endfor %}
+    </div>
+    <div class="kg" aria-hidden="true">
+      <svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+        {%- for nd in kg.nodes %}<line x1="50" y1="50" x2="{{ nd.x }}" y2="{{ nd.y }}"/>{% endfor %}
+      </svg>
+      {%- for nd in kg.nodes %}
+      <span class="nd" style="left:{{ nd.x }}%;top:{{ nd.y }}%">{{ nd.label }}</span>
+      {%- endfor %}
+      <span class="core">{{ kg.core }}</span>
+    </div>
+  </div>
+
+  <ul class="highlights">
+    {%- for h in about.highlights %}
+    <li class="chip"><b>{{ h.label }}</b> {{ h.note }}</li>
+    {%- endfor %}
+  </ul>
+
+  <h2 class="block-h">{{ about.work_heading }}</h2>
+  <ul class="work">
+    {%- for w in about.work %}
+    <li>
+      <div class="work-head">
+        <h3>{{ w.title }}</h3>
+        <span class="work-org">{{ w.org }}</span>
+      </div>
+      <p>{{ w.text }}</p>
+      <div class="work-links">
+        {%- for l in w.links %}
+        {%- set ext = l.url.startswith(('http://', 'https://')) %}
+        <a href="{{ url(l.url) }}"{% if ext %} target="_blank" rel="noopener"{% endif %}>{{ icon('external' if ext else 'arrow') }}<span>{{ l.label }}</span></a>
+        {%- endfor %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ul>
+  <p class="work-foot">Research code and papers: see <a href="{{ url('/research/') }}">Research</a> and <a href="{{ url('/publications/') }}">Publications</a>.</p>
+
+  <h2 class="block-h">Timeline</h2>
+  <ul class="news">
+    {%- for n in news %}
+    <li><span class="when{% if n.upcoming %} up{% endif %}">{{ n.date }}</span><p>{{ n.text | mdinline }}</p></li>
+    {%- endfor %}
+  </ul>
+</section>
+{% endblock %}

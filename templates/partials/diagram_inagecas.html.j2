@@ -1,0 +1,54 @@
+{#- Inagecas request flow, redrawn from the README's ASCII diagram as inline SVG so
+    it scales on phones and follows the light/dark theme (classes are styled in
+    styles.css, section "diagram"). Coordinates live in a 340 x 366 box. -#}
+<svg class="diagram" viewBox="0 0 340 366" role="img" aria-labelledby="dg-title dg-desc">
+  <title id="dg-title">Inagecas request flow</title>
+  <desc id="dg-desc">A question passes through the API gateway and a policy gate with PII and prompt-injection guardrails and intent routing, then hybrid retrieval over an index built by the ingestion worker, then grounded answer generation with validation. The outcome is an answer, a refusal or clarifying question, or an escalation to a human queue. Postgres records every run and OpenTelemetry traces every step.</desc>
+  <defs>
+    <marker id="dg-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8z" class="arrow"/></marker>
+    <marker id="dg-arrow-edge" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 8 4 0 8z" class="arrow edge"/></marker>
+  </defs>
+
+  <rect class="b" x="70" y="6" width="100" height="24" rx="6"/>
+  <text class="t" x="120" y="22" text-anchor="middle">Client</text>
+  <path class="a" d="M120 30v13" marker-end="url(#dg-arrow)"/>
+
+  <rect class="b" x="16" y="48" width="208" height="36" rx="6"/>
+  <text class="t" x="120" y="63" text-anchor="middle">API gateway</text>
+  <text class="s" x="120" y="76" text-anchor="middle">auth · rate limiting · PII masking</text>
+  <path class="a" d="M120 84v13" marker-end="url(#dg-arrow)"/>
+
+  <rect class="b" x="16" y="102" width="208" height="50" rx="6"/>
+  <text class="t" x="120" y="118" text-anchor="middle">Policy gate</text>
+  <text class="s" x="120" y="131" text-anchor="middle">PII and prompt-injection guardrails</text>
+  <text class="s" x="120" y="143" text-anchor="middle">intent classification and routing</text>
+  <path class="a" d="M120 152v13" marker-end="url(#dg-arrow)"/>
+
+  <rect class="b" x="16" y="170" width="208" height="50" rx="6"/>
+  <text class="t" x="120" y="186" text-anchor="middle">Hybrid retrieval</text>
+  <text class="s" x="120" y="199" text-anchor="middle">dense embeddings + BM25 · cross-encoder rerank</text>
+  <text class="s" x="120" y="211" text-anchor="middle">screenshot facts steer the query · Qdrant</text>
+  <rect class="b" x="236" y="170" width="94" height="50" rx="6"/>
+  <text class="t" x="283" y="186" text-anchor="middle">Ingestion</text>
+  <text class="s" x="283" y="199" text-anchor="middle">parse · chunk</text>
+  <text class="s" x="283" y="211" text-anchor="middle">embed · index</text>
+  <path class="a dash" d="M236 195h-8" marker-end="url(#dg-arrow-edge)"/>
+  <path class="a" d="M120 220v13" marker-end="url(#dg-arrow)"/>
+
+  <rect class="b hi" x="16" y="238" width="208" height="50" rx="6"/>
+  <text class="t" x="120" y="254" text-anchor="middle">Grounded answer</text>
+  <text class="s" x="120" y="267" text-anchor="middle">LiteLLM → Groq, local Ollama fallback</text>
+  <text class="s" x="120" y="279" text-anchor="middle">validated: citation coverage · LLM judge</text>
+
+  <path class="a" d="M120 288v10h-64v6" marker-end="url(#dg-arrow)"/>
+  <path class="a" d="M120 288v10h36v6" marker-end="url(#dg-arrow)"/>
+  <path class="a" d="M120 288v10h150v6" marker-end="url(#dg-arrow)"/>
+  <rect class="b" x="16" y="308" width="80" height="28" rx="6"/>
+  <text class="t o" x="56" y="326" text-anchor="middle">Answer</text>
+  <rect class="b" x="104" y="308" width="104" height="28" rx="6"/>
+  <text class="t o" x="156" y="326" text-anchor="middle">Refuse / clarify</text>
+  <rect class="b" x="216" y="308" width="108" height="28" rx="6"/>
+  <text class="t o" x="270" y="326" text-anchor="middle">Escalate to human</text>
+
+  <text class="m" x="170" y="356" text-anchor="middle">Postgres records every run · OpenTelemetry traces every step</text>
+</svg>

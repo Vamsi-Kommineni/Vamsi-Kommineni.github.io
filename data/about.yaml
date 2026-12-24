@@ -1,0 +1,86 @@
+# About / landing page content.
+eyebrow: About
+heading: GenAI / Applied AI Engineer
+sub: LLM, RAG and AI agents. Computer vision and vision-language models. Knowledge graphs.
+
+# Short bio (markdown allowed: **bold**, *italics*, [links](url)).
+bio:
+  - >-
+    I build generative AI systems: LLM applications, RAG pipelines and AI agents.
+    Most recently I was **Founding AI Lead at Nixi AI**, an EXIST-funded AI startup
+    in healthcare, where I was the only AI engineer in a team of three. There I built
+    and deployed LLM and RAG services on Google Cloud and Azure, put diagnosis coding
+    and patient letter generation into production, developed and tested agentic
+    workflows, and fine-tuned models for German speech-to-text and for anonymizing
+    sensitive text.
+  - >-
+    I am a PhD candidate in computer science at the **Heinz Nixdorf Chair for
+    Distributed Information Systems** (Friedrich-Schiller-Universität Jena;
+    dissertation submission planned for early 2027). My research covers LLM-based information extraction, knowledge graph and
+    ontology construction, computer vision and vision-language models, published in
+    PeerJ Computer Science and at SEMANTiCS.
+  - >-
+    Machine learning since 2019. LLM and GenAI work since 2023, in
+    production since 2025. Open to GenAI and applied AI roles in any industry.
+
+# Highlight chips (label is emphasized in the accent color).
+highlights:
+  - { label: "Since 2019",    note: "machine learning" }
+  - { label: "Since 2025",    note: "GenAI in production" }
+  - { label: "Peer-reviewed", note: "PeerJ CS, SEMANTiCS" }
+
+# "Selected work" cards, shown above the timeline. Links are site paths or full URLs.
+work_heading: Selected work
+work:
+  - title: RAG and agentic workflows
+    org: Nixi AI
+    text: >-
+      RAG pipelines that retrieve and synthesize evidence from four kinds of source
+      (Qdrant, FAISS, Azure AI Search), deployed on Google Cloud and Azure. Multi-step
+      LLM workflows with tool use and structured outputs (LangGraph), developed and
+      tested.
+    links:
+      - { label: "CV", url: "/cv/#experience" }
+  - title: Document, speech and privacy pipelines for German-language data
+    org: Nixi AI
+    text: >-
+      Built from scratch: diagnosis coding over the full code catalogue, in production
+      with 98% top-3 accuracy on an internal benchmark; patient letters generated with
+      RAG, in production; Whisper fine-tuned on text-to-speech audio; a MedBERT model
+      that redacted about 98% of the sensitive data in its test set.
+    links:
+      - { label: "CV", url: "/cv/#experience" }
+  - title: Computer vision and vision-language models
+    org: FSU Jena
+    text: >-
+      Classification, object detection and instance segmentation pipelines on an image
+      dataset built in-house, and CLIP-based extraction of information from images
+      with natural-language prompts.
+    links:
+      - { label: "Research", url: "/research/" }
+  - title: Inagecas
+    org: Personal project
+    text: >-
+      Customer-support pipeline that answers only from approved documentation and
+      otherwise refuses or escalates. Hybrid retrieval, reranking, answer validation,
+      tracing, eval suite.
+    links:
+      - { label: "Project", url: "/projects/#inagecas" }
+      - { label: "GitHub", url: "https://github.com/Vamsi-Kommineni/Inagecas" }
+  - title: llm-logs
+    org: Open source
+    text: >-
+      Python library that records every LLM call to JSONL, SQLite or OpenTelemetry
+      without blocking the application.
+    links:
+      - { label: "Project", url: "/projects/#llm-logs" }
+      - { label: "GitHub", url: "https://github.com/Vamsi-Kommineni/LLM_Logs" }
+
+# Knowledge-graph motif: central node = initials, surrounded by focus areas.
+kg_core: VK
+kg_nodes:
+  - LLMs & RAG
+  - AI Agents
+  - Computer Vision
+  - Knowledge Graphs
+  - Reproducible ML

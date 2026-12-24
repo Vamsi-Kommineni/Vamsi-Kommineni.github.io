@@ -1,0 +1,80 @@
+# Projects page. Per item: `id` is the anchor target (e.g. /projects/#inagecas),
+# `repo` renders as the "Code" link, optional `links` [{label, url}] follow it,
+# `tags` render as chips. `diagram: inagecas` includes the inline SVG flow chart
+# from templates/partials/diagram_inagecas.html.j2.
+eyebrow: Projects
+heading: Selected projects
+sub: Applied AI systems and open-source research code.
+meta_description: >-
+  Code and projects by Vamsi Kommineni: Inagecas (AI customer support), llm-logs (LLM
+  call logging), automatic knowledge-graph & ontology construction, multi-LLM retrieval
+  with RAG, and agentic pipelines.
+
+items:
+  - id: inagecas
+    name: Inagecas
+    role: Personal project
+    description: >-
+      An AI customer-support pipeline that answers strictly from approved documentation,
+      and refuses, asks a clarifying question or escalates to a human queue when it is
+      not sure. A policy gate screens every request (PII detection, prompt-injection
+      blocking, intent routing). Retrieval combines dense embeddings and BM25 with a
+      cross-encoder reranker. Every draft answer is checked for citation coverage and
+      judged for support by a second model before it is sent. Attached screenshots are
+      read into structured facts that steer retrieval. Every stage is traced with
+      OpenTelemetry, and a regression eval suite scores the pipeline against a curated
+      ticket set. Hosted models run through LiteLLM with local Ollama fallbacks, so a
+      provider outage lowers quality instead of dropping tickets.
+    repo: https://github.com/Vamsi-Kommineni/Inagecas
+    links:
+      - { label: "Pipeline report", url: "https://github.com/Vamsi-Kommineni/Inagecas/blob/main/docs/pipeline-report.md" }
+    tags: [RAG, Guardrails, Hybrid retrieval, Reranking, Answer validation, OpenTelemetry, Eval suite, FastAPI, Qdrant]
+    diagram: inagecas
+
+  - id: llm-logs
+    name: llm-logs
+    role: Open source
+    description: >-
+      A small Python library that records every LLM call an application makes: prompts,
+      completions, the parameters really used, latency, tokens, errors and trace context.
+      Records go to JSONL, SQLite or OpenTelemetry. Capturing a call costs about a tenth
+      of a millisecond, all slow work happens on a background thread, and credentials are
+      kept out of the logs by construction. Adapters for Groq, OpenAI and Anthropic, with
+      streaming and async support. Version 1 was a 2024 script from my PhD work. Version 2
+      (2026) was developed with Claude Code.
+    repo: https://github.com/Vamsi-Kommineni/LLM_Logs
+    tags: [LLM observability, OpenTelemetry, Python library, Claude Code]
+
+  - id: kg-construction
+    name: Automatic KG & ontology construction with LLMs
+    role: fusion-jena · research
+    description: >-
+      A pipeline that automatically constructs ontologies and knowledge graphs from text using
+      large language models, with a focus on reproducibility.
+    repo: https://github.com/fusion-jena/automatic-KG-creation-with-LLM
+    links:
+      - { label: "Paper", url: "https://arxiv.org/abs/2403.08345" }
+    tags: [Knowledge graphs, Ontology, LLMs]
+
+  - id: multi-llm-rag
+    name: Multi-LLM information retrieval with RAG
+    role: fusion-jena · research
+    description: >-
+      An information-retrieval pipeline that ensembles multiple LLMs with retrieval-augmented
+      generation to extract deep-learning methodologies from biodiversity literature.
+    repo: https://github.com/fusion-jena/information-retrieval-using-multiple-LLM-and-RAG
+    links:
+      - { label: "Paper", url: "https://doi.org/10.7717/peerj-cs.3204" }
+    tags: [RAG, LLM ensemble, Information retrieval]
+
+  - id: agentic-cq
+    name: Agentic competency-question generation
+    role: fusion-jena · research
+    description: >-
+      An agentic, retrieval-augmented pipeline that generates, validates, and consolidates
+      competency questions from scientific literature to support knowledge-graph and ontology
+      development. Applied to the copolymer domain.
+    repo: https://github.com/fusion-jena/Agentic-CQ-Generation
+    links:
+      - { label: "Poster paper (SEMANTiCS 2026)", url: "https://2026-eu.semantics.cc/page/p&d-detail?page=25" }
+    tags: [AI agents, RAG, Knowledge graphs]

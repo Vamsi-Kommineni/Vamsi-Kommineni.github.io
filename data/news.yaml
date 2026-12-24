@@ -1,0 +1,27 @@
+# Timeline on the About page. Newest first. Markdown allowed.
+# Set upcoming: true to tag an item as planned/upcoming.
+# Conference and dataset history lives on the Talks and Publications pages.
+- date: "2027"
+  upcoming: true
+  text: "Dissertation submission planned (early 2027)."
+- date: "2026"
+  text: "Released **Inagecas** and version 2 of **llm-logs** as open source."
+- date: "2026"
+  text: >-
+    Poster paper at **SEMANTiCS 2026**: agentic competency-question generation for
+    copolymer domain ontologies.
+- date: "2026"
+  text: "Concluded my Founding AI Lead role at **Nixi AI**."
+- date: "2025"
+  text: >-
+    Joined **Nixi AI** as Founding AI Lead: LLM and RAG services on Google Cloud and
+    Azure, plus diagnosis coding, speech-to-text and anonymization pipelines for
+    German-language data.
+- date: "2025"
+  text: >-
+    Two papers in *PeerJ Computer Science*: a multi-LLM information-retrieval pipeline,
+    and a study of deep-learning method reproducibility.
+- date: "2024"
+  text: "Paper at **SEMANTiCS (NLP4KGC)** on automating knowledge-graph construction with LLMs."
+- date: "2020"
+  text: "Started PhD research at Friedrich-Schiller-Universität Jena."

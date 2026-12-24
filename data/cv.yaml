@@ -1,0 +1,37 @@
+# CV page: intro and the "Selected projects" block. Experience, education and
+# skills live in experience.yaml, education.yaml and skills.yaml. The summary and
+# the project lines mirror the PDF CV (CV_Kommineni.pdf); update both together.
+eyebrow: Curriculum Vitae
+heading: Experience & skills
+meta_description: >-
+  Curriculum vitae of Vamsi Kommineni: experience, education, and skills. Download the PDF.
+
+summary: >-
+  Applied AI engineer (machine learning since 2019) who builds AI applications around
+  real use cases, from first prototype to production: data, models, evaluation,
+  deployment and the interface stakeholders use. Most recently Founding AI Lead in the
+  EXIST founding team of a healthcare AI startup: built and deployed LLM and RAG
+  services on Google Cloud and Azure, and built agentic workflows, speech and
+  anonymization pipelines for sensitive German-language data. Before that, four years
+  as AI Engineer at Friedrich-Schiller-Universität Jena on LLM, knowledge graph and
+  computer vision pipelines.
+
+projects:
+  - name: Inagecas
+    kind: personal project
+    url: https://github.com/Vamsi-Kommineni/Inagecas
+    text: >-
+      AI customer-support pipeline that answers only from approved documentation and
+      otherwise refuses, asks a clarifying question or escalates to a human queue.
+      Policy gate (PII and prompt-injection guardrails, intent routing), hybrid dense +
+      BM25 retrieval with cross-encoder reranking, answer validation (citation coverage,
+      LLM judge), screenshot reading, OpenTelemetry tracing and a regression eval
+      suite. FastAPI services, Qdrant, Postgres, Redis, LiteLLM (Groq with local
+      Ollama fallback), Docker Compose.
+  - name: llm-logs
+    kind: open source
+    url: https://github.com/Vamsi-Kommineni/LLM_Logs
+    text: >-
+      Python library that records LLM calls (prompts, completions, parameters, latency,
+      tokens, errors) to JSONL, SQLite or OpenTelemetry on a background thread, with
+      credential redaction built in. Version 2 (2026) developed with Claude Code.

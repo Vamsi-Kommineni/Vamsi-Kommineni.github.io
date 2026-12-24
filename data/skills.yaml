@@ -1,0 +1,15 @@
+# Skill groups for the CV page. Mirrors the "Core Skills" block of the PDF CV.
+- group: Generative AI & LLMs
+  items: RAG (chunking, embeddings, retrieval, reranking, evaluation), AI agents with tool use / function calling (LangChain, LangGraph), structured outputs, LLM fine-tuning, prompt engineering, vector databases (Qdrant, FAISS, Azure AI Search, Chroma)
+- group: Evaluation & Observability
+  items: RAG metrics (groundedness, context and answer relevance), regression evals as CI gates, LLM-as-judge; latency percentiles, time to first token; OpenTelemetry, Prometheus, Grafana
+- group: Machine Learning & Deep Learning
+  items: Computer vision (classification, detection, segmentation), NLP (BERT fine-tuning), multimodal / vision-language models, speech-to-text (Whisper fine-tuning), classical ML (Decision Tree, Random Forest, XGBoost)
+- group: Cloud & MLOps
+  items: Google Cloud (Vertex AI, Cloud Run, Cloud Build, Cloud Storage, IAM and service accounts), Azure (AI Search, Blob Storage, Document Intelligence), Docker, CI/CD, HPC and GPU clusters
+- group: Programming & Frameworks
+  items: Python, SQL (Postgres); PyTorch, Hugging Face Transformers, scikit-learn, pandas; FastAPI, Streamlit, Chainlit, LangChain, LangGraph
+- group: AI-assisted development
+  items: Claude Code and Cursor used daily for code generation, refactoring, debugging and test automation
+- group: Languages
+  items: English (business fluent); German (B1 certified, telc; B2 course completed); Telugu (native)

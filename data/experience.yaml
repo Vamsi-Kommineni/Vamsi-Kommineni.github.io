@@ -1,0 +1,45 @@
+# CV experience timeline (newest first). Each role -> bullets.
+# Mirrors the PDF CV (CV_Kommineni.pdf) line for line; update both together.
+- when: "May 2025 - May 2026"
+  role: Founding AI Lead
+  org: Nixi AI
+  location: Wiesbaden / remote
+  summary: >-
+    EXIST-funded medical AI startup (three full-time people); sole AI engineer, EXIST
+    founding team.
+  bullets:
+    - "Built and deployed production LLM services and the product's APIs on Google Cloud (Gemini on Vertex AI) and Azure, choosing the model for each task by task complexity and the latency users expected."
+    - "Implemented RAG from scratch over four source types (specialist literature, user uploads, in-house datasets, curated web sources) with query routing and agentic retrieval loops; evaluated groundedness, context and answer relevance."
+    - "Developed and tested agentic multi-step LLM workflows in LangGraph, with tool calling and schema-constrained JSON outputs, for decision support and automated documentation."
+    - "Set up the cloud deployment: Docker containers deployed to Cloud Run through Cloud Build; service accounts and IAM for Cloud Run, Cloud Build and Cloud Storage; on Azure, AI Search, Blob Storage and Document Intelligence."
+    - "Put two more systems into production: diagnosis coding of free-text case descriptions over the full code catalogue (98% top-3 accuracy on an internal benchmark) and patient letters generated with RAG over reference letters."
+    - "Fine-tuned Whisper in several sizes for German medical vocabulary on audio from text-to-speech models, and a MedBERT model for GDPR-aware anonymization that redacted about 98% of the sensitive data in the test set."
+    - "Led AI product strategy and full-stack development: a deep search app over the RAG sources and Streamlit and Chainlit frontends, all used in internal testing; co-authored grant proposals and supported hiring."
+
+- when: "Nov 2020 - Dec 2024"
+  role: AI Engineer
+  org: Friedrich-Schiller-Universität Jena
+  org_note: Heinz Nixdorf Chair for Distributed Information Systems
+  location: Jena, Germany
+  summary: "Application domain: biodiversity."
+  bullets:
+    - "Designed and [open-sourced](https://github.com/fusion-jena/automatic-KG-creation-with-LLM) an LLM pipeline that builds ontologies and knowledge graphs from scientific text (350+ GitHub stars, 45+ forks)."
+    - "Extracted deep learning methodology details from hundreds of research articles with a RAG pipeline that combines five open LLMs; published in PeerJ Computer Science (2025)."
+    - "Built computer vision pipelines on an in-house image dataset, from data collection and annotation to evaluation; fine-tuned classification and instance segmentation models and extracted image information with CLIP and Qwen-VL."
+    - "Led the image and text annotation teams, co-supervised a master's and a bachelor's thesis and co-taught part of a graduate seminar; co-organized sessions at TDWG 2022 and GfÖ 2023."
+
+- when: "Apr 2019 - Sep 2020"
+  role: Machine Learning Engineer (Student Assistant)
+  org: Max Planck Institute for Biogeochemistry
+  location: Jena, Germany
+  summary: >-
+    Alongside the M.Sc. Trained regression models (Decision Tree, Random Forest,
+    XGBoost) that predict 14,721 global leaf-area values; ran annotation projects for
+    classification, detection and segmentation.
+
+- when: "Apr 2018 - Aug 2018"
+  role: Intern, Signal Processing
+  org: University of Applied Sciences Jena (EAH Jena)
+  location: Jena, Germany
+  bullets:
+    - Reconstructed noisy signals in Python using compressed sensing and Fourier transforms across varying noise thresholds, then assessed signal integrity.

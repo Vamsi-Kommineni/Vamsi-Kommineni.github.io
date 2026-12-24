@@ -1,0 +1,39 @@
+# Research focus areas (rendered as numbered cards). Order = display order.
+eyebrow: Research
+heading: What I work on
+sub: Methods for extracting structured knowledge from text and images, used in research and in production.
+meta_description: >-
+  Research focus of Vamsi Kommineni: generative AI & LLMs, computer vision & multimodal
+  models, knowledge graphs & NLP, speech, document & privacy AI, reproducible ML, and
+  AI for science.
+
+areas:
+  - title: Generative AI & LLMs
+    body: >-
+      Retrieval-augmented generation, agentic multi-step workflows, LLM fine-tuning,
+      and prompt engineering, built into deployable systems on Google Cloud and Azure.
+  - title: Computer Vision & Multimodal
+    body: >-
+      Image classification, object detection, and instance segmentation, plus
+      vision-language models (CLIP) that read images from natural-language prompts.
+  - title: Knowledge Graphs & NLP
+    body: >-
+      LLM-supported construction of knowledge graphs and ontologies from unstructured
+      text, and information retrieval across large scientific literature. Includes
+      agentic generation of competency questions for ontology development (copolymer
+      domain, SEMANTiCS 2026).
+  - title: Speech, Document & Privacy AI
+    body: >-
+      German speech-to-text fine-tuning for domain-specific vocabulary, automatic coding
+      of free-text documents into standardized classification systems, retrieval over
+      specialist literature, and GDPR-aware anonymization of sensitive text. Built in a
+      healthcare setting; the methods carry over to any document-heavy industry.
+  - title: Reproducible ML
+    body: >-
+      Evaluating and improving the reproducibility of deep-learning methods, with
+      data versioning and lineage for trustworthy experiments.
+  - title: AI for Science
+    body: >-
+      Applying these methods at scale to real scientific data, with biodiversity
+      informatics as the primary application domain and copolymer research as a
+      second one.
