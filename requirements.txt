@@ -1,6 +1,6 @@
 # Site build. Pinned so local builds and CI produce the same output; bump
 # deliberately (run `make check` afterwards).
 Jinja2==3.1.6
-MarkupSafe==3.0.3
-PyYAML==6.0.3
-Markdown==3.10.3
+MarkupSafe==3.0.4
+PyYAML==6.0.5
+Markdown==3.11.4
